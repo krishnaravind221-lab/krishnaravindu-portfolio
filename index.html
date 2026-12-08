@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishnaravindu R — Director of Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: {
+      stone: { 50:'#f4f2ec',100:'#ebe8e0',200:'#dcd8cd',300:'#c9c5b8',400:'#9da39a',500:'#6c736b',600:'#535a53',700:'#3e453f',800:'#2a312c',900:'#1a221d',950:'#13261f' },
+      zinc: { 100:'#eef2ee',200:'#d9e2db',300:'#cbd7ce',400:'#a7b8ac',500:'#7d9286',700:'#2f5546',800:'#24453a',900:'#17302a',950:'#10231d' },
+      black: '#0c1b16',
+      amber: { 300:'#f7c6a6',400:'#f0a57a',500:'#e88d5c' }
+    } } } };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    /* VOICE: editorial and quiet, a working DOP's book. IDEA: a contact sheet of real frames, each one a door to the full film on YouTube.
+       PICTURE: his own High On Y frames and lighting clips; titles sit on dark frames where no still exists yet.
+       COLOUR and TYPE: warm stone paper and ink, the High On Y case study on black with gold headings. LAYOUT: hero frame, credits list, case study band, kit, contact. */
+    :root { color-scheme: light; --bg: #f4f2ec; --ink: #13261f; --gold: #f0a57a; }
+    body { background-color: var(--bg); color: var(--ink); font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; overflow-x: clip; }
+    .aspect-cinema { aspect-ratio: 16 / 9; }
+    .aspect-vertical { aspect-ratio: 9 / 16; }
+    .frame-lines::before { content: ""; position: absolute; inset: 9% 6%; border: 1px solid rgba(255,255,255,.22); pointer-events: none; }
+    .play-dot { width: 64px; height: 64px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-stone-950">
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-stone-950/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
+      <a href="#reel" class="text-sm font-semibold tracking-tight text-stone-50">Krishnaravindu R <span class="ml-1 font-normal text-stone-400">— DOP</span></a>
+      <nav class="hidden items-center gap-7 text-sm font-medium text-stone-300 md:flex">
+        <a href="#work" class="transition hover:text-amber-300">Credits</a>
+        <a href="#highony" class="transition hover:text-amber-300">High On Y case study</a>
+        <a href="#about" class="transition hover:text-amber-300">About &amp; kit</a>
+        <a href="#contact" class="transition hover:text-amber-300">Contact</a>
+      </nav>
+      <a href="#contact" class="inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-amber-400 px-4 text-sm font-semibold text-stone-950 transition hover:bg-amber-300">
+        <i data-lucide="mail" class="h-4 w-4"></i><span>Book a shoot</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <div class="bg-stone-950">
+    <section id="reel" class="mx-auto max-w-6xl px-5 pt-12 pb-14 sm:px-8 lg:pt-20">
+      <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-8">
+          <p class="mb-4 text-sm font-medium text-amber-300">Director of Photography · Cinematographer · Bengaluru / Kollam</p>
+          <h1 class="text-4xl font-semibold tracking-tight text-stone-50 sm:text-6xl sm:leading-[1.05]">In-house DOP crafting narrative films, multicam studios and commercial visuals.</h1>
+        </div>
+        <div class="lg:col-span-4">
+          <p class="text-base leading-relaxed text-stone-300">In-house DOP at Adupon Studios, Bengaluru. Sony Alpha and FX3 cine camera operation, lighting design, multicam podcast setups, gimbal work and on-set crew management.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 overflow-hidden rounded-lg border border-white/10 bg-black shadow-2xl">
+        <div class="relative aspect-cinema w-full overflow-hidden">
+          <video class="h-full w-full object-cover" src="media/bluspring-ceo.mp4" poster="media/bluspring-ceo.jpg" autoplay muted loop playsinline preload="auto" aria-label="Bluspring CEO interview, warm practical-lit office set"></video>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-4 p-5 sm:p-8">
+            <div>
+              <p class="text-sm font-semibold text-amber-300">Featured · Bluspring · 2026</p>
+              <p class="mt-1 text-lg font-semibold text-white sm:text-2xl">Bluspring CEO Feature</p>
+            </div>
+            <a href="#work" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-stone-950 shadow-lg transition hover:bg-amber-300">
+              <i data-lucide="arrow-down" class="h-4 w-4"></i><span>See all credits</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- Credits -->
+    <section id="work" class="mx-auto max-w-6xl border-t border-stone-200 px-5 py-16 sm:px-8">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-sm font-medium text-stone-500">Selected credits, 2025–2026</p>
+          <h2 class="mt-1 text-3xl font-semibold tracking-tight text-stone-950">Productions</h2>
+        </div>
+        <div id="filters" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div id="projects" class="mt-10 divide-y divide-stone-200 border-t border-b border-stone-200"></div>
+    </section>
+
+    <!-- High On Y case study -->
+    <section id="highony" class="bg-black text-zinc-100">
+      <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+        <div class="text-center">
+          <p class="text-sm font-semibold text-amber-300">Case study · Podcast and promotional</p>
+          <h2 class="mt-2 text-3xl font-bold tracking-tight sm:text-5xl" style="color:var(--gold)">High On Y</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-zinc-300">Camera, lighting and multicam setup across podcast episodes: Cam 1 on the host, Cam 2 on the guest, plus a split-screen frame, and three 9:16 lighting looks for promotional reels.</p>
+        </div>
+
+        <div id="stills" class="mt-10 grid gap-4 sm:grid-cols-3"></div>
+
+        <div class="mt-16 text-center">
+          <h3 class="text-2xl font-bold tracking-tight sm:text-3xl" style="color:var(--gold)">Vertical lighting setups (9:16)</h3>
+          <p class="mx-auto mt-2 max-w-xl text-sm text-zinc-400">Three studio looks shot for High On Y reels.</p>
+        </div>
+        <div class="mx-auto mt-8 grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-3">
+          <figure class="overflow-hidden rounded-lg border border-zinc-800 bg-zinc-950">
+            <video class="aspect-vertical w-full bg-black object-cover" src="media/light-setup-1.mp4" poster="media/light-setup-1.jpg" controls loop muted playsinline autoplay></video>
+            <figcaption class="flex items-center justify-between border-t border-zinc-800 px-4 py-3"><span class="text-sm font-semibold text-white">Light setup 1</span><span class="text-sm text-amber-400">Warm peach key</span></figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-lg border border-zinc-800 bg-zinc-950">
+            <video class="aspect-vertical w-full bg-black object-cover" src="media/light-setup-2.mp4" poster="media/light-setup-2.jpg" controls loop muted playsinline autoplay></video>
+            <figcaption class="flex items-center justify-between border-t border-zinc-800 px-4 py-3"><span class="text-sm font-semibold text-white">Light setup 2</span><span class="text-sm text-cyan-400">Dark moody + rim</span></figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-lg border border-zinc-800 bg-zinc-950">
+            <video class="aspect-vertical w-full bg-black object-cover" src="media/light-setup-3.mp4" poster="media/light-setup-3.jpg" controls loop muted playsinline autoplay></video>
+            <figcaption class="flex items-center justify-between border-t border-zinc-800 px-4 py-3"><span class="text-sm font-semibold text-white">Light setup 3</span><span class="text-sm text-fuchsia-400">Violet gobo + lamp</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="mt-16 grid gap-6 lg:grid-cols-2">
+          <div class="overflow-hidden rounded-lg bg-stone-50 p-5 text-stone-900">
+            <div class="mb-3 flex items-center justify-between border-b border-zinc-200 pb-2">
+              <span class="text-sm font-bold text-zinc-800">Overhead lighting plot</span>
+              <span class="text-sm text-zinc-500">Adupon Studios set</span>
+            </div>
+            <svg viewBox="0 0 460 280" class="h-auto w-full" role="img" aria-label="Top-down plan of the High On Y set: two keys from the sides, two tube lights behind, two cameras crossing and one wide">
+              <rect x="10" y="10" width="440" height="260" fill="#fafafa" stroke="#e4e4e7" stroke-width="1.5" rx="6" />
+              <rect x="110" y="24" width="240" height="10" fill="#18181b" rx="2" />
+              <text x="230" y="20" text-anchor="middle" font-size="9" font-weight="700" fill="#52525b">STUDIO BACKDROP / PRACTICALS</text>
+              <rect x="115" y="42" width="70" height="7" fill="#06b6d4" rx="2" /><text x="150" y="60" text-anchor="middle" font-size="8" font-weight="600" fill="#0891b2">Tube 1 (cool rim)</text>
+              <rect x="275" y="42" width="70" height="7" fill="#d946ef" rx="2" /><text x="310" y="60" text-anchor="middle" font-size="8" font-weight="600" fill="#a21caf">Tube 2 (accent)</text>
+              <circle cx="170" cy="120" r="16" fill="#1e293b" /><text x="170" y="123" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">HOST</text>
+              <circle cx="290" cy="120" r="16" fill="#1e293b" /><text x="290" y="123" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">GUEST</text>
+              <polygon points="48,140 82,115 88,125 54,150" fill="#f59e0b" /><line x1="85" y1="120" x2="150" y2="120" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3 3" />
+              <rect x="20" y="156" width="96" height="28" fill="#fff" stroke="#d4d4d8" rx="3" /><text x="68" y="168" text-anchor="middle" font-size="8" font-weight="700" fill="#18181b">Aputure key L</text><text x="68" y="179" text-anchor="middle" font-size="7.5" fill="#52525b">Softbox / 5600K</text>
+              <polygon points="412,140 378,115 372,125 406,150" fill="#f59e0b" /><line x1="375" y1="120" x2="310" y2="120" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3 3" />
+              <rect x="344" y="156" width="96" height="28" fill="#fff" stroke="#d4d4d8" rx="3" /><text x="392" y="168" text-anchor="middle" font-size="8" font-weight="700" fill="#18181b">Amaran key R</text><text x="392" y="179" text-anchor="middle" font-size="7.5" fill="#52525b">Diffused / 5600K</text>
+              <rect x="148" y="216" width="44" height="22" fill="#09090b" rx="3" /><text x="170" y="230" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">CAM 1</text><line x1="170" y1="216" x2="278" y2="136" stroke="#71717a" stroke-width="1" stroke-dasharray="2 2" />
+              <rect x="208" y="226" width="44" height="22" fill="#09090b" rx="3" /><text x="230" y="240" text-anchor="middle" font-size="8.5" font-weight="700" fill="#f59e0b">WIDE</text><line x1="230" y1="226" x2="230" y2="120" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="2 2" />
+              <rect x="268" y="216" width="44" height="22" fill="#09090b" rx="3" /><text x="290" y="230" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">CAM 2</text><line x1="290" y1="216" x2="182" y2="136" stroke="#71717a" stroke-width="1" stroke-dasharray="2 2" />
+              <text x="230" y="262" text-anchor="middle" font-size="8" font-weight="600" fill="#52525b">Sony A7 IV multicam · Samyang 24–70mm</text>
+            </svg>
+          </div>
+          <div class="flex flex-col justify-between gap-6 rounded-lg border border-zinc-800 bg-zinc-950 p-6">
+            <dl class="space-y-5 text-base">
+              <div><dt class="text-sm font-semibold" style="color:var(--gold)">Role</dt><dd class="mt-1 text-white">DOP: camera, lighting, set build and crew lead</dd></div>
+              <div><dt class="text-sm font-semibold" style="color:var(--gold)">Camera and lenses</dt><dd class="mt-1 text-white">Sony A7 IV (Cam 1 and Cam 2), Samyang 24–70mm</dd></div>
+              <div><dt class="text-sm font-semibold" style="color:var(--gold)">Lighting</dt><dd class="mt-1 text-white">Aputure and Amaran keys, cool rim and accent tubes, practical lamps</dd></div>
+              <div><dt class="text-sm font-semibold" style="color:var(--gold)">Production</dt><dd class="mt-1 text-white">Adupon Studios, Bengaluru</dd></div>
+            </dl>
+            <div class="flex flex-wrap gap-3 border-t border-zinc-800 pt-5">
+              <a href="https://youtu.be/rfmAKrKACWk" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 text-sm font-bold text-black transition hover:opacity-90" style="background:var(--gold)"><i data-lucide="play" class="h-4 w-4 fill-current"></i><span>Watch on YouTube</span></a>
+              <a href="https://www.instagram.com/reel/Dcl4NNuvXfF/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-zinc-700 px-5 text-sm font-medium text-zinc-100 transition hover:border-amber-400"><i data-lucide="film" class="h-4 w-4"></i><span>Instagram reel</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & kit -->
+    <section id="about" class="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+      <div class="grid gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <p class="text-sm font-medium text-stone-500">Experience and education</p>
+          <h2 class="mt-1 text-3xl font-semibold tracking-tight text-stone-950">Krishnaravindu R</h2>
+          <p class="mt-4 text-base leading-relaxed text-stone-600">In-House DOP at Adupon Studios, Bengaluru (Dec 2025 – Present). Runs camera, lighting and multicam setups for podcasts, advertisements, corporate features, entrepreneur interviews, food cinematography and outdoor events.</p>
+          <p class="mt-3 text-base leading-relaxed text-stone-500">Bachelor of Visual Arts, Acharya Institutes, Bengaluru (2021 – 2024). Malayalam (native), English (fluent), Tamil (conversational).</p>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:col-span-7">
+          <div class="rounded-lg border border-stone-200 bg-white p-6">
+            <h3 class="text-sm font-semibold text-stone-500">Cameras and lenses</h3>
+            <ul class="mt-4 space-y-2.5 text-base text-stone-700">
+              <li>Sony FX3, FX30, A7S III, A7 IV, iPhone</li>
+              <li>Sigma Cine, Canon CN-E</li>
+              <li>Zeiss Supreme / CP.3, Samyang 24–70mm</li>
+              <li>Adobe Lightroom</li>
+            </ul>
+          </div>
+          <div class="rounded-lg border border-stone-200 bg-white p-6">
+            <h3 class="text-sm font-semibold text-stone-500">Lighting, grip and craft</h3>
+            <ul class="mt-4 space-y-2.5 text-base text-stone-700">
+              <li>Aputure / Amaran, Godox, natural light</li>
+              <li>DJI Ronin / RS gimbals</li>
+              <li>Multicam podcasts, talking heads, food</li>
+              <li>Studio management and crew coordination</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-stone-950 px-5 py-14 sm:px-8">
+    <div class="mx-auto flex max-w-6xl flex-col justify-between gap-6 sm:flex-row sm:items-center">
+      <div>
+        <h2 class="text-3xl font-semibold tracking-tight text-stone-50">Book Krishnaravindu R</h2>
+        <p class="mt-1 text-base text-stone-300">Bengaluru, Karnataka · Kollam, Kerala</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="button" data-copy="krishnaravind221@gmail.com" class="copy-btn inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 text-sm font-medium text-stone-50 transition hover:border-amber-400 hover:text-amber-300"><i data-lucide="mail" class="h-4 w-4"></i><span>krishnaravind221@gmail.com</span></button>
+        <button type="button" data-copy="+91 81297 35185" class="copy-btn inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 text-sm font-medium text-stone-50 transition hover:border-amber-400 hover:text-amber-300"><i data-lucide="phone" class="h-4 w-4"></i><span>+91 81297 35185</span></button>
+      </div>
+    </div>
+    <p class="mx-auto mt-4 max-w-6xl text-sm text-stone-400">Tap the email or number to copy it.</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/95 p-4" role="dialog" aria-modal="true" aria-label="Frame grab">
+    <button id="lbClose" type="button" class="absolute right-4 top-4 rounded-full bg-stone-900/80 p-2 text-stone-300 hover:text-white" aria-label="Close"><i data-lucide="x" class="h-6 w-6"></i></button>
+    <button id="lbPrev" type="button" class="absolute left-3 rounded-full bg-stone-900/80 p-2.5 text-stone-300 hover:text-white" aria-label="Previous frame"><i data-lucide="chevron-left" class="h-6 w-6"></i></button>
+    <figure class="max-w-5xl text-center">
+      <img id="lbImg" src="media/highony-split.jpg" alt="" class="max-h-[80vh] w-auto rounded object-contain" />
+      <figcaption id="lbCap" class="mt-3 text-sm text-stone-300"></figcaption>
+    </figure>
+    <button id="lbNext" type="button" class="absolute right-3 rounded-full bg-stone-900/80 p-2.5 text-stone-300 hover:text-white" aria-label="Next frame"><i data-lucide="chevron-right" class="h-6 w-6"></i></button>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 hidden rounded-full bg-stone-950 px-4 py-2 text-sm font-medium text-white shadow-xl" role="status"></div>
+
+  <script>
+  {
+    const PROJECTS = [
+      { cat: "podcast", label: "Podcast · multicam", year: "2026", title: "High On Y",
+        about: "DOP: camera, lighting and podcast setup for multicam episodes and vertical promotional shoots, leading the production team.",
+        facts: [["Episode", "Gud Gum co-founder Mayank B. Nagori"], ["Format", "Multicam and 9:16 reels"], ["Camera", "Sony A7 IV (Cam 1 and Cam 2)"], ["Production", "Adupon Studios"]],
+        video: "https://youtu.be/rfmAKrKACWk", still: "media/thumb-highony.jpg", alt: "High On Y episode thumbnail: host Sukhita Srinivasan with Gud Gum co-founder Mayank B. Nagori",
+        extra: [["Case study", "#highony", "layers"], ["Channel", "https://www.youtube.com/@highony", "external-link"]] },
+      { cat: "podcast", label: "Podcast · multicam", year: "2026", title: "Gopal Raj Labs",
+        about: "DOP: camera, lighting and multicam podcast setup for studio episodes, leading the production team.",
+        facts: [["Episode", "11 Athlete Mindsets of New-Age CEOs, with Deckline Leitao"], ["Client", "Gopal Raj"], ["Camera", "Sony A7 IV"], ["Production", "Adupon Studios"]],
+        video: "https://youtu.be/VX87HeT9yFs", still: "media/thumb-gopalrajlabs.jpg", alt: "Gopal Raj Labs episode thumbnail: 11 Athlete Mindsets of New-Age CEOs with Deckline Leitao",
+        extra: [["Channel", "https://www.youtube.com/@gopalrajlabs", "external-link"]] },
+      { cat: "narrative", label: "Short film", year: "2025", title: "Reverie",
+        about: "A contemporary short film about an artist whose vivid dreams connect to her real life, revealing she is sleepwalking as her dream actions play out in reality.",
+        facts: [["Directors", "Hisham Riyas & Vijay Vijayan"], ["Cinematography", "Arjunlal & Krishnaravindu"], ["Runtime", "09:31"], ["Views", "10K+ on YouTube"]],
+        video: "https://youtu.be/o6QZtAEm_gQ", still: "media/thumb-reverie.jpg", alt: "Reverie poster frame: an artist in white painting a blank canvas in a forest", extra: [] },
+      { cat: "corporate", label: "Corporate video", year: "2026", title: "Bluspring CEO Feature",
+        about: "DOP: designed the cinematic lighting setup, operated camera and managed the on-set team for an executive brand feature.",
+        facts: [["Client", "Bluspring"], ["Camera", "Sony A7 IV"], ["Role", "DOP · lighting design"]],
+        video: "", loop: "media/bluspring-ceo.mp4", poster: "media/bluspring-ceo.jpg", alt: "Bluspring CEO interview, warm practical-lit office set", extra: [] }
+    ];
+    const STILLS = [
+      ["media/highony-cam1.jpg", "Cam 1 · host frame", "High On Y host on Cam 1"],
+      ["media/highony-cam2.jpg", "Cam 2 · guest frame", "High On Y guest on Cam 2"],
+      ["media/highony-split.jpg", "Split screen · both cameras", "High On Y split screen of both cameras"]
+    ];
+    const FILTERS = [["all", "All"], ["podcast", "Podcast"], ["narrative", "Short film"], ["corporate", "Corporate"]];
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const ext = href => href.startsWith("#") ? "" : ' target="_blank" rel="noopener noreferrer"';
+
+    const thumb = p => {
+      if (p.loop) return `<div class="relative aspect-cinema overflow-hidden rounded-md bg-stone-950">
+        <video class="h-full w-full object-cover" src="${esc(p.loop)}" poster="${esc(p.poster)}" autoplay muted loop playsinline preload="auto" aria-label="${esc(p.alt)}"></video>
+        <span class="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-sm text-stone-50"><span class="h-2 w-2 rounded-full bg-amber-400"></span>Clip from the shoot</span>
+        <span class="absolute bottom-3 right-3 rounded-full bg-black/60 px-3 py-1.5 text-sm text-stone-200">Full video on request</span></div>`;
+      const inner = p.still
+        ? `<img src="${esc(p.still)}" alt="${esc(p.alt)}" class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" />`
+        : `<div class="frame-lines absolute inset-0 bg-gradient-to-br ${p.tone}"></div><div class="absolute inset-x-[8%] bottom-[14%] text-left"><p class="text-sm font-semibold text-amber-300">${esc(p.label)} · ${esc(p.year)}</p><p class="mt-1 text-3xl font-semibold tracking-tight text-white sm:text-4xl">${esc(p.title)}</p></div>`;
+      if (!p.video) return `<div class="relative aspect-cinema overflow-hidden rounded-md bg-stone-950">${inner}<span class="absolute right-4 top-4 rounded-full bg-black/60 px-3 py-1.5 text-sm text-stone-200">Video on request</span></div>`;
+      return `<a href="${esc(p.video)}" target="_blank" rel="noopener noreferrer" class="group relative block aspect-cinema overflow-hidden rounded-md bg-stone-950" aria-label="Watch ${esc(p.title)} on YouTube">${inner}
+        <span class="absolute inset-0 bg-black/10 transition group-hover:bg-black/25"></span>
+        <span class="play-dot absolute left-1/2 top-1/2 -ml-8 -mt-8 grid place-items-center rounded-full bg-white/95 text-stone-950 shadow-xl transition group-hover:scale-110"><i data-lucide="play" class="ml-1 h-6 w-6 fill-current"></i></span>
+        <span class="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-3 py-1.5 text-sm font-medium text-white"><i data-lucide="youtube" class="h-4 w-4"></i>YouTube</span></a>`;
+    };
+
+    document.getElementById("projects").innerHTML = PROJECTS.map((p, i) => `
+      <article data-cat="${p.cat}" class="project grid gap-8 py-10 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-7">${thumb(p)}</div>
+        <div class="lg:col-span-5">
+          <div class="flex items-center justify-between text-sm font-semibold text-stone-600"><span>${esc(p.label)}</span><span>${esc(p.year)}</span></div>
+          <h3 class="mt-3 text-2xl font-semibold tracking-tight text-stone-950">${esc(p.title)}</h3>
+          <p class="mt-3 text-base leading-relaxed text-stone-600">${esc(p.about)}</p>
+          <dl class="mt-5 grid grid-cols-[7.5rem_minmax(0,1fr)] gap-y-2 border-t border-stone-200 pt-4 text-sm">
+            ${p.facts.map(([k, v]) => `<dt class="text-stone-500">${esc(k)}</dt><dd class="font-medium text-stone-900">${esc(v)}</dd>`).join("")}
+          </dl>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            ${p.video ? `<a href="${esc(p.video)}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-stone-950 px-5 text-sm font-medium text-white transition hover:bg-stone-800"><i data-lucide="play" class="h-4 w-4 fill-current"></i><span>Watch on YouTube</span></a>` : ""}
+            ${p.extra.map(([l, h, ic]) => `<a href="${esc(h)}"${ext(h)} class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-stone-300 bg-white px-5 text-sm font-medium text-stone-800 transition hover:border-stone-900"><i data-lucide="${ic}" class="h-4 w-4"></i><span>${esc(l)}</span></a>`).join("")}
+          </div>
+        </div>
+      </article>`).join("");
+
+    const fbox = document.getElementById("filters");
+    const on = "rounded-full bg-stone-950 px-4 py-2 text-sm font-medium text-stone-50";
+    const off = "rounded-full border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-stone-700 hover:border-stone-900";
+    fbox.innerHTML = FILTERS.map(([k, l], i) => `<button type="button" data-f="${k}" class="${i ? off : on}" aria-pressed="${!i}">${l}</button>`).join("");
+    fbox.addEventListener("click", e => {
+      const b = e.target.closest("[data-f]"); if (!b) return;
+      fbox.querySelectorAll("[data-f]").forEach(x => { const a = x === b; x.className = a ? on : off; x.setAttribute("aria-pressed", a); });
+      document.querySelectorAll(".project").forEach(c => c.classList.toggle("hidden", b.dataset.f !== "all" && c.dataset.cat !== b.dataset.f));
+    });
+
+    document.getElementById("stills").innerHTML = STILLS.map(([src, cap, alt], i) => `
+      <button type="button" data-i="${i}" class="still group relative aspect-cinema overflow-hidden rounded-md bg-zinc-950 text-left">
+        <img src="${src}" alt="${esc(alt)}" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-3.5 text-sm font-medium text-white">${esc(cap)}</span>
+      </button>`).join("");
+
+    const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap");
+    let cur = 0;
+    const openLb = i => { cur = (i + STILLS.length) % STILLS.length; lbImg.src = STILLS[cur][0]; lbImg.alt = STILLS[cur][2]; lbCap.textContent = STILLS[cur][1]; lb.classList.remove("hidden"); lb.classList.add("flex"); };
+    const closeLb = () => { lb.classList.add("hidden"); lb.classList.remove("flex"); };
+    document.getElementById("stills").addEventListener("click", e => { const b = e.target.closest(".still"); if (b) openLb(+b.dataset.i); });
+    document.getElementById("lbPrev").addEventListener("click", () => openLb(cur - 1));
+    document.getElementById("lbNext").addEventListener("click", () => openLb(cur + 1));
+    document.getElementById("lbClose").addEventListener("click", closeLb);
+    lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", e => {
+      if (lb.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLb(); else if (e.key === "ArrowLeft") openLb(cur - 1); else if (e.key === "ArrowRight") openLb(cur + 1);
+    });
+
+    const toast = document.getElementById("toast");
+    const showToast = m => { toast.textContent = m; toast.classList.remove("hidden"); clearTimeout(window.__t); window.__t = setTimeout(() => toast.classList.add("hidden"), 2400); };
+    document.querySelectorAll(".copy-btn").forEach(b => b.addEventListener("click", () => {
+      const t = b.dataset.copy;
+      try { navigator.clipboard.writeText(t).then(() => showToast("Copied: " + t), () => showToast(t)); } catch (e) { showToast(t); }
+    }));
+
+    const keepPlaying = v => { v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); };
+    const vids = [...document.querySelectorAll("video[autoplay]:not([controls])")];
+    vids.forEach(v => { v.addEventListener("pause", () => { if (!document.hidden && !v.dataset.userPaused) keepPlaying(v); }); v.addEventListener("click", () => { v.dataset.userPaused = v.paused ? "" : "1"; }); });
+    const vio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) keepPlaying(e.target); }), { threshold: 0.2 });
+    vids.forEach(v => vio.observe(v));
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) vids.forEach(v => { if (!v.dataset.userPaused) keepPlaying(v); }); });
+    if (window.lucide) lucide.createIcons();
+  }
+  </script>
+</body>
+</html>
